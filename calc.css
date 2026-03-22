@@ -1,0 +1,93 @@
+:root {
+    --bg-color: #1a1a2e;
+    --card-bg: #16213e;
+    --text-main: #e94560;
+    --text-soft: #f1f1f1;
+    --accent: #0f3460;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-soft);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator-card {
+    background: var(--card-bg);
+    width: 360px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.display-area {
+    background: #000;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: right;
+    margin-bottom: 20px;
+    border: 1px solid var(--accent);
+}
+
+#result-display { font-size: 2.5rem; font-weight: bold; color: var(--text-main); }
+#op-indicator { font-size: 0.8rem; text-transform: uppercase; opacity: 0.7; }
+
+.input-group { display: flex; gap: 10px; margin-bottom: 15px; }
+
+input {
+    width: 50%;
+    padding: 12px;
+    background: var(--accent);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.op-btn {
+    padding: 15px;
+    background: #533483;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.op-btn:hover { background: var(--text-main); }
+
+.action-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.calc { background: var(--text-main); color: white; }
+.clear { background: #444; color: #ccc; }
+
+.history-section {
+    margin-top: 20px;
+    border-top: 1px solid var(--accent);
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+ul { list-style: none; padding: 0; font-size: 0.85rem; }
+li { padding: 8px; border-bottom: 1px solid #1a1a2e; color: #888; }
