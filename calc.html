@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS OS Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <header>
+            <h2>System Calculator</h2>
+        </header>
+
+        <div class="display-area">
+            <div id="op-indicator">Select Operation</div>
+            <div id="result-display">0</div>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="num1" placeholder="First Number">
+            <input type="number" id="num2" placeholder="Second Number">
+        </div>
+
+        <div class="controls">
+            <button class="op-btn" onclick="setOp('add', '+')">+</button>
+            <button class="op-btn" onclick="setOp('subtract', '-')">-</button>
+            <button class="op-btn" onclick="setOp('multiply', '×')">×</button>
+            <button class="op-btn" onclick="setOp('divide', '÷')">÷</button>
+        </div>
+
+        <button class="action-btn calc" onclick="performCalc()">Run Calculation</button>
+        <button class="action-btn clear" onclick="resetApp()">Clear System</button>
+
+        <div class="history-section">
+            <h4>Calculation History</h4>
+            <ul id="history-list">
+                <li class="empty-msg">No logs yet...</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="calc.js"></script>
+</body>
+</html>
